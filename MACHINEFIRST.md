@@ -62,7 +62,7 @@ normative_artifacts:
   - id: "ART-INDEX-01"
     path: "index.html"
     hash_algorithm: "sha256"
-    digest: "38d3c2e41028fe2cb9e5742f04da4a712a546e4b47bab1ee9e96130a1541dff1"
+    digest: "c1ea8c5a95ab3c2b5c09932204463cf4eaf30e9920ea4f0b744d02bc557c8cc1"
     claimed_level: "stated"
     toolchain: "HTML5 + Schema.org JSON-LD"
     toolchain_image_digest: "sha256:8f9c2d4e6a1b3c5d7e9f0a2b4c6d8e0f1a3b5c7d9e1f3a5b7c9d1e3f5a7b9c1d"
