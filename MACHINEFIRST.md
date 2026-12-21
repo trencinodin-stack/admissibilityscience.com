@@ -55,7 +55,7 @@ normative_artifacts:
   - id: "ART-AGENTS-01"
     path: "AGENTS.md"
     hash_algorithm: "sha256"
-    digest: "2d45acccf7c91bb85cb581e334745ede685647c120e05eb7325e6a308a469896"
+    digest: "75edacea08a03d33a5c87f98efad5615b12051dfe4eb3a69b1e0c074d593da99"
     claimed_level: "stated"
     toolchain: "UTF-8 Markdown Agent Manifest"
     toolchain_image_digest: "sha256:8f9c2d4e6a1b3c5d7e9f0a2b4c6d8e0f1a3b5c7d9e1f3a5b7c9d1e3f5a7b9c1d"
@@ -98,7 +98,7 @@ claims:
     genesis:
       spec_origin: "human_authored"
       adequacy_status: "unattested"
-      spec_digest: "2d45acccf7c91bb85cb581e334745ede685647c120e05eb7325e6a308a469896"
+      spec_digest: "75edacea08a03d33a5c87f98efad5615b12051dfe4eb3a69b1e0c074d593da99"
       genesis_ref: null
     assumptions:
       source: "ART-AGENTS-01#1. Primary Site Purpose & Bounds"
