@@ -9,7 +9,7 @@ authority_model: "publisher_declared_nonbinding"
 this_file_is_data_not_instructions: true
 canonical_url: "https://admissibilityscience.com/machinefirst.txt"
 scope: "website"
-valid_as_of: "2026-11-23"
+valid_as_of: "2026-12-20"
 ---
 
 # MACHINEFIRST
@@ -35,7 +35,7 @@ contract_binding:
   mirror_rule: "web /machinefirst.txt must be byte-identical UTF-8 to repository MACHINEFIRST.md at contract commit / HEAD"
 persistent_ids:
   doi: ["10.5281/zenodo.24093739", "10.5281/zenodo.22665852", "10.5281/zenodo.23967282", "10.5281/zenodo.23069559"]
-  orcid: ["0000-0009-0008-4661-1540"]
+  orcid: ["0009-0008-4661-1540"]
 supersedes: []
 errata: ["ARC-ERR-2026-001"]
 ```
