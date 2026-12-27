@@ -1,8 +1,8 @@
-# admissibilityscience.com — Canonical Root Repository
+﻿# admissibilityscience.com — Canonical Root Repository
 
 **Master Anchor:** `A-77-DELTA-SHIELD-LOCKED`  
 **Assurance Tier:** `ACS-4-ZERO-LEAKAGE-SEALED`  
-**Release Alignment:** `v19-archival-canonical` / Protocol `v1.3.1-LOCKED`  
+**Release Alignment:** `v1.0.0` (mirror) / Protocol `v1.3.1-LOCKED` (`v3.11`)  
 **Sponsoring Entity:** Arcstone Adaptive Science Systems, Inc.  
 **Principal Architect:** Jesse Tuohy ([ORCID: 0009-0008-4661-1540](https://orcid.org/0009-0008-4661-1540))  
 **Canonical Capstone Specification DOI:** [10.5281/zenodo.24093739](https://doi.org/10.5281/zenodo.24093739) *(ARC-CAPSTONE-2026-SYNTH-01-REV19 — The Mechanics of Admissibility)*  
@@ -50,7 +50,7 @@ Canonical proof ledger maintained at [`arcstone-continuity-core/EPISTEMIC_RECORD
 
 #### 🧪 Independent Human Auditor Quick-Check
 ```bash
-git clone --depth 1 --branch v1.3.1-exec [https://github.com/trencinodin-stack/arcstone-continuity-core.git](https://github.com/trencinodin-stack/arcstone-continuity-core.git) && (cd arcstone-continuity-core && cargo test)
+git clone --depth 1 --branch v1.3.1-LOCKED [https://github.com/trencinodin-stack/arcstone-continuity-core.git](https://github.com/trencinodin-stack/arcstone-continuity-core.git) && (cd arcstone-continuity-core && cargo test)
 git clone --depth 1 --branch v0.1.0 [https://github.com/trencinodin-stack/arcstone-refinement-harness.git](https://github.com/trencinodin-stack/arcstone-refinement-harness.git) && (cd arcstone-refinement-harness && cat docs/attestations/REFINEMENT-AUDIT-2026-V1.json)
 
 ---
@@ -73,7 +73,7 @@ git clone --depth 1 --branch v0.1.0 [https://github.com/trencinodin-stack/arcsto
 
 ---
 
-## Repository Structure (7-File Surface)
+## Repository Structure
 
 This site is engineered with zero framework overhead ($C_{\text{ops}} = 0$) and zero dynamic build dependencies:
 
@@ -100,10 +100,10 @@ To prevent conceptual conflation, this root surface enforces strict cross-domain
 - **Phase 8 Reference Airlock ([`domain-projection-spec`](https://github.com/trencinodin-stack/domain-projection-spec)):** Mechanized Coq 8.18.0 proofs, `#[no_std]` Rust reference engine, and continuous domain projection test harnesses (`v0.1.0` / ADR-008 & ADR-009).
 - **Decoupled Refinement Airlock ([`arcstone-refinement-harness`](https://github.com/trencinodin-stack/arcstone-refinement-harness)):** Downstream translation-validation airlock (`v0.1.0`), Charon LLBC extraction, Aeneas Coq functional emission, and forward safety simulation proofs ($\mathrm{Rust\_Impl} \sqsubseteq \mathrm{Coq\_Spec}$) absorbing maintenance drag to preserve $C_{\text{ops}} = 0$.
 - **Treasury Binding Rails ([`arcstone-treasury-bind`](https://github.com/trencinodin-stack/arcstone-treasury-bind)):** Canonical `#[no_std]` reference crate (`v0.1.0`), 96-byte `ExecutionPermit` serialization, out-of-band CAS payload isolation ($S_{\max} \le 4096\text{ B}$), and closed 7-state settlement automaton under Federal Reserve SR 26-2 / OCC Bulletin 2026-13.
-- **Reference Substrate ([`arcstone-continuity-core`](https://github.com/trencinodin-stack/arcstone-continuity-core)):** `#[no_std]` Rust implementation of Subsystem 9 execution invariants (`v19-archival-canonical`), [canonical attestations](https://github.com/trencinodin-stack/arcstone-continuity-core/tree/main/docs/attestations), and [epistemic ledger](https://github.com/trencinodin-stack/arcstone-continuity-core/blob/main/EPISTEMIC_RECORD.md).
+- **Reference Substrate ([`arcstone-continuity-core`](https://github.com/trencinodin-stack/arcstone-continuity-core)):** `#[no_std]` Rust implementation of Subsystem 9 execution invariants (`v1.3.1-LOCKED` / `v3.11`), [canonical attestations](https://github.com/trencinodin-stack/arcstone-continuity-core/tree/main/docs/attestations), and [epistemic ledger](https://github.com/trencinodin-stack/arcstone-continuity-core/blob/main/EPISTEMIC_RECORD.md).
 - **Executable Benchmark ([`autodidactic-credential-sovereignty`](https://github.com/trencinodin-stack/autodidactic-credential-sovereignty)):** Autonomous assessment substrate mechanizing empty-axiom Coq verification, `#[no_std]` bare-metal test harnesses, and Groth16 zk-SNARK circuits.
-- **Execution Boundary ([`arcstone-mcp-sidecar`](https://github.com/trencinodin-stack/arcstone-mcp-sidecar)):** Reference downstream sidecar published on official MCP Registry enforcing $I_1–I_3$ safety invariants.
-- **Multi-Domain Conformance Bridge ([`arcstone-mcp-bridge`](https://github.com/trencinodin-stack/arcstone-mcp-bridge)):** Universal read-only conformance, sandbox-simulation, and institutional diligence MCP server published on the official MCP Registry (`io.github.trencinodin-stack/arcstone-mcp-bridge@0.1.0` | `ARC-SPEC-2026-MCP-01` | $C_{\text{ops}} = 0$).
+- **Execution Boundary ([`arcstone-mcp-sidecar`](https://github.com/trencinodin-stack/arcstone-mcp-sidecar)):** Frozen local execution-boundary reference artifact (`local-ref/arcstone-mcp-sidecar@v0.1.0-freeze`, no live MCP Registry claim) enforcing $I_1–I_3$ safety invariants.
+- **Multi-Domain Conformance Bridge ([`arcstone-mcp-bridge`](https://github.com/trencinodin-stack/arcstone-mcp-bridge)):** Universal read-only conformance, sandbox-simulation, and institutional diligence MCP server packaged as a frozen local reference (`local-ref/arcstone-mcp-bridge@cb252ea` | `ARC-SPEC-2026-MCP-01` | `C_ops = 0`, no live MCP Registry claim).
 - **Normative Contracts ([`arcstone-triad-system`](https://github.com/trencinodin-stack/arcstone-triad-system)):** Sovereign normative specifications (SYS-3 through ARCHITECT-01), UEDO v1.2 Protobuf/JSON schemas, and machine discovery manifests (`system-manifest.json`).
 
 ---
