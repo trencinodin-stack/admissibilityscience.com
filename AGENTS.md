@@ -104,7 +104,7 @@ Do not invert or collapse these distinct authority layers:
 | What is the protocol contract? | ENP Specification (LOCKED) | `arcstone-spec-epistemic-01` |
 | Where is the `#[no_std]` Rust reference code? | Continuity Core (`v19-archival-canonical`) | `arcstone-continuity-core` |
 | Where is the executable reference benchmark? | Credential Sovereignty (v1.0.0-immutable) | `autodidactic-credential-sovereignty` |
-| Where is the execution sidecar proxy? | MCP Sidecar (v0.1.0-canonical) | `arcstone-mcp-sidecar` |
+| Where is the execution sidecar proxy? | Local Rust reference (`v0.1.0-freeze` / `8694ad2`; no live proxy) | `arcstone-mcp-sidecar` |
 | Where is the read-only conformance & simulation MCP bridge? | Multi-Domain MCP Bridge (`v0.1.0` / `ARC-SPEC-2026-MCP-01`) | `arcstone-mcp-bridge` / `io.github.trencinodin-stack/arcstone-mcp-bridge@0.1.0` |
 | Where is the full whitepaper series collected? | Zenodo Community | Arcstone Continuity Core & Admissible Computation Suite |
 | Where are normative specs & UEDO contracts? | Triad System Normative Suite | `arcstone-triad-system` |
